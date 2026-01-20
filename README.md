@@ -1,6 +1,9 @@
 # Fake News Detector for Students
 
 This is a mini project that detects fake news using Machine Learning and NLP.
+Dataset used: WELFake Dataset  
+Source: https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification
+
 
 ## Dataset
 - WELFake Dataset
